@@ -2,6 +2,10 @@
 
 Menu AI is built using a variety of technologies that work together to provide users with a fast, reliable, and responsive experience. Here are the main technologies we are using:
 
+## OpenAI API
+
+The OpenAI API is an artificial intelligence platform that provides a set of powerful natural language processing tools. With the OpenAI API, we can generate high-quality text, answer questions, and perform language translation tasks. We use the OpenAI API in Menu AI to generate menu suggestions based on the user's input and preferences. It allows us to provide personalized recommendations and improve the overall user experience.
+
 ## React.js
 
 React.js is a popular JavaScript library for building user interfaces. It allows us to create reusable UI components and efficiently manage the application's state. React.js provides a fast and responsive user experience by leveraging virtual DOM and minimizing the number of DOM manipulations.
